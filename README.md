@@ -4,11 +4,12 @@ My practice code for learning `while` loops, `for` loops and `range()` in Python
 
 ## Topics Covered
 - `while` and `for` loops
-- `break` and `continue`
+- `break`, `continue` and `pass`
 - `else` with a `for` loop
 - The `range()` function
 - Looping through lists, tuples and strings
 - Searching for a value (linear search)
+- Sum of natural numbers and factorial
 
 ## Files
 | File | What it does |
@@ -20,6 +21,9 @@ My practice code for learning `while` loops, `for` loops and `range()` in Python
 | `break.py` | Stops a search using `break` |
 | `continue.py` | Prints even numbers from 0 to 20 using `continue` |
 | `range_function.py` | Uses `range()` with start, stop and step |
+| `pass statement.py` | Uses `pass` as a placeholder |
+| `sum_natural.py` | Finds the sum of the first n natural numbers using `while` |
+| `factorial.py` | Finds the factorial of n using `for` |
 
 ## Practice Questions
 | File | Task |
@@ -31,6 +35,9 @@ My practice code for learning `while` loops, `for` loops and `range()` in Python
 | `practice-5.py` | Search a tuple using `while` |
 | `practice-6.py` | Print list elements using `for` |
 | `practice-7.py` | Search a tuple using `for` |
+| `practice-8.py` | Print numbers from 1 to 100 using `range()` |
+| `practice-9.py` | Print numbers from 100 to 1 using `range()` |
+| `practice-10.py` | Print a multiplication table using `range()` |
 
 ## How to Run
 Install Python 3, then run any file (keep the quotes if the name has spaces or brackets):
